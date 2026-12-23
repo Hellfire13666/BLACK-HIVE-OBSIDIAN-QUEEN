@@ -1,78 +1,110 @@
 <div align="center">
 
-![BLACK HIVE // OBSIDIAN QUEEN](queen-banner.jpg)
+<img src="queen-banner.jpg" alt="BLACK HIVE — Obsidian Queen in Molten Honey" width="100%">
 
 # 🐝 BLACK HIVE // OBSIDIAN QUEEN
 
-### SISTER SEARCH · RAINBOW PRISM · WINDOWS EDITION
+### 👑 SISTER SEARCH · RAINBOW PRISM · WINDOWS EDITION
+
+![Windows](https://img.shields.io/badge/Windows-11-9B5DE5?style=for-the-badge)
+![HTML](https://img.shields.io/badge/Single_file-HTML-ECB53C?style=for-the-badge)
+![Sources](https://img.shields.io/badge/Research-9_providers-793BB7?style=for-the-badge)
+![Links](https://img.shields.io/badge/Link_drop-50-FFC83D?style=for-the-badge)
+
+<img src="queen-icon.png" alt="Crowned amethyst honeybee emblem" width="150">
 
 **Nine public collections. One hive. A universe of knowledge.**
 
-**GLITCHBYTE PHANTOM LABS**
+🌈 🟡 🟢 🔵 🟣 🩷
 
-[**⬡ SEARCH FILE**](BLACK-HIVE-OBSIDIAN-QUEEN.html) · [**🐝 WINDOWS ICON**](BLACK-HIVE.ico) · [**👑 SOCIAL ART**](social-preview.jpg)
+**GLITCHBYTE PHANTOM LABS · WINDOWS SISTER TOOL #2**
+
+[**🍯 Download search file**](BLACK-HIVE-OBSIDIAN-QUEEN.html) · [**👑 Queen artwork**](queen-banner.jpg) · [**🐝 Windows icon**](release/BLACK-HIVE.ico) · [**💜 Social art**](social-preview.jpg)
 
 </div>
 
 ---
 
-## ✦ THE HIVE
+## 🍯 Search the hive
 
-A standalone, single-file HTML research search built for Windows desktop browsers. The approved **Obsidian Queen in Molten Honey** artwork flows across the page, while **Rainbow Prism** results shine in honey-gold, lime, turquoise, electric blue, violet and pink.
+A standalone, single-page research reader for Windows browsers. Original **Obsidian Queen in Molten Honey** artwork, rich purple and gold, and a rainbow of honey, lime, turquoise, blue, violet and pink result titles.
 
-Search public collections, explore results, and expand **Read here** to view available article text, abstracts, book descriptions and other provider-supported information without automatically opening a new tab.
+Explore books, historical archives, science, art, literature and public reference collections. Read available excerpts and abstracts **inside the page** with **Read here**, or follow the linked original source.
 
-**Nine public research sources:** Wikipedia · Wikisource · Open Library · Crossref · Europe PMC · NASA Image Library · Art Institute of Chicago · Library of Congress · Internet Archive.
+| Feature | What it does |
+| :--- | :--- |
+| 🟡 Hive Search | Search one provider or all nine public collections. |
+| 🟢 Link Drop | Up to 50 unique source URLs per search. |
+| 🔵 Inline Reader | View available article text, descriptions and abstracts. |
+| 🟣 Provider Timing | See elapsed times, timeout outcomes and session-only rates. |
+| 🩷 Rainbow Prism | Colorful results, copy links and print results. |
 
-## ✦ START HERE · WINDOWS
+## 👑 Begin here · Windows 11
 
-1. Open **[BLACK-HIVE-OBSIDIAN-QUEEN.html](BLACK-HIVE-OBSIDIAN-QUEEN.html)** in this repository and select **Download raw file**.
-2. Open the downloaded HTML in **Firefox**. No installer or local server is required.
-3. Enter a topic, or expand **Search examples**, and select all nine providers or a single source.
-4. Press **Search the hive**. Browse up to **50 unique source URLs** per search.
-5. Press **Read here** on a result to expand content available from that provider. The original source remains linked.
+1. Open [**BLACK-HIVE-OBSIDIAN-QUEEN.html**](BLACK-HIVE-OBSIDIAN-QUEEN.html) and select GitHub's **Download raw file** button. Save it in Downloads.
+2. Double-click the saved HTML, or right-click → **Open with** → Firefox or another current desktop browser.
+3. Type a research topic or click one of the built-in search examples.
+4. Choose **All nine providers** (or one provider) and a timeout. Press **Search the hive**.
+5. Browse the results. Use **Read here** for available article information, **Copy links** to copy URLs, or **Print results** to print.
 
-**Try:** `honeybees` · `Apollo 11` · `history of computing` · `black holes` · `ancient Egypt` · `women in science` · `The Great Wave` · `Edgar Allan Poe`.
+**No installation, Python, WSL, accounts or API keys required.** Internet access is needed for live searches.
 
-## ✦ INSIDE THE HIVE
+## 🌈 Search recipes
 
-| Feature | Description |
-| :-- | :-- |
-| ⬡ Hive Search | Nine independent public research collections. |
-| 🌈 Rainbow Prism | Vibrant link titles, glowing borders and colorful result panels. |
-| 📖 Inline Reader | Available text, abstracts and descriptions inside the page. |
-| ⏱ Provider Diagnostics | Response time, timeout limit and session-only rate per provider. |
-| 🍯 Link Drop | Up to 50 unique source URLs, with copy and print options. |
-| 🛑 Search Controls | Timeout selector and stop button. |
+Choose a topic, select the suggested source (or all nine), and press **Search the hive**.
 
-## ✦ PRIVACY, ACCURACY & LIMITS
+| Topic to try | Suggested provider |
+| :--- | :--- |
+| 🍯 `honeybees` | Wikipedia / Europe PMC |
+| 🚀 `Apollo 11` | NASA Image Library |
+| 💾 `history of computing` | Internet Archive |
+| 🌌 `black holes` | Crossref |
+| 🏺 `ancient Egypt` | Library of Congress |
+| 🔬 `women in science` | Open Library |
+| 🎨 `The Great Wave` | Art Institute of Chicago |
+| 📚 `Edgar Allan Poe` | Wikisource |
 
-- The HTML does not require an account or API key and does not save search history.
-- Queries are sent to the selected public providers when you press **Search**. Each provider has its own privacy terms and usage limits.
-- The inline reader can show only the content a source makes available to the browser. **Full articles are not guaranteed.** Access controls and browser cross-origin restrictions remain in place.
-- Providers may time out or return irrelevant results. URL deduplication does not guarantee unique titles.
-- This is a public-knowledge research companion, **not** the original network-monitoring tool.
+## 💜 Nine research collections
 
-## ✦ ART & WINDOWS SHORTCUT
+[Wikipedia](https://en.wikipedia.org/) · [Wikisource](https://en.wikisource.org/) · [Open Library](https://openlibrary.org/) · [Crossref](https://search.crossref.org/) · [Europe PMC](https://europepmc.org/) · [NASA Image Library](https://images.nasa.gov/) · [Art Institute of Chicago](https://www.artic.edu/) · [Library of Congress](https://www.loc.gov/) · [Internet Archive](https://archive.org/)
+
+## ⚡ Provider timing & privacy
+
+- The timeout is applied per provider. Rates reflect completed attempts in the current page session, not a provider's uptime or historical reliability.
+- The HTML does not automatically save search history. Selected providers receive the search terms when you press **Search** and apply their own privacy and usage policies.
+- Results may be incomplete, irrelevant or unavailable. Unique URLs can have repeating titles. Inline reading depends on what each source makes available; full articles are not guaranteed.
+- This is an independent public-knowledge research companion, not the original network-monitoring tool.
+
+## 🎨 Queen's art vault
 
 <div align="center">
 
-![Crowned Amethyst Honeybee](queen-icon.png)
+<img src="social-preview.jpg" alt="Obsidian Queen social sharing artwork" width="75%">
 
 </div>
 
-To create a Windows shortcut: right-click the downloaded HTML in Windows Explorer → **Show more options** → **Send to** → **Desktop (create shortcut)**. Right-click the shortcut → **Properties** → **Change Icon** → **Browse** and select **[BLACK-HIVE.ico](BLACK-HIVE.ico)**.
+| Approved release file | Purpose |
+| :--- | :--- |
+| [BLACK-HIVE-OBSIDIAN-QUEEN.html](BLACK-HIVE-OBSIDIAN-QUEEN.html) | Original, unchanged standalone search page |
+| [queen-banner.jpg](queen-banner.jpg) | Queen banner |
+| [queen-icon.png](queen-icon.png) | Crowned honeybee emblem |
+| [social-preview.jpg](social-preview.jpg) | Social artwork, 1200 × 630, under 1 MB |
+| [BLACK-HIVE.ico](release/BLACK-HIVE.ico) | Approved Windows shortcut icon |
 
-Use **[social-preview.jpg](social-preview.jpg)** (1200 × 630, under 1 MB) under **GitHub → Settings → Social preview**.
+**Desktop shortcut:** Right-click the downloaded HTML → **Show more options** → **Send to** → **Desktop (create shortcut)**. For a shortcut that supports custom icons, open its **Properties → Change Icon → Browse** and choose the downloaded approved ICO. The previously uploaded root icon remains available separately.
 
-## ✦ SISTER PROJECT
-
-**BLACK HIVE // OBSIDIAN QUEEN · Sister Search** is an independent Windows research edition. The original [HONEYTRAP // BLACK HIVE](https://github.com/Hellfire13666/honeytrap-black-hive) remains separate and unchanged.
+**Social sharing:** The approved social artwork is ready for GitHub's **Settings → Social preview**. The repository's social-preview setting has not been changed.
 
 ---
 
 <div align="center">
 
-**GLITCHBYTE PHANTOM LABS** · *Curiosity has a queen.* 🐝👑
+🟡 🟢 🔵 🟣 🩷
+
+**BLACK HIVE // OBSIDIAN QUEEN · Sister Search**
+
+*Curiosity has a queen.*
+
+**GLITCHBYTE PHANTOM LABS** 🐝👑
 
 </div>
